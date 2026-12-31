@@ -1,0 +1,29 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vinoth-G18", email = "vinothvinothg1812@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.7",
+    "ollama>=0.6.5",
+    "pymupdf>=1.28.2",
+    "pypdf>=7.4.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+rag = "rag:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
